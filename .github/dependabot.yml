@@ -1,0 +1,23 @@
+version: 2
+updates:
+  - package-ecosystem: npm
+    directory: /
+    schedule:
+      interval: weekly
+    open-pull-requests-limit: 5
+    groups:
+      minor-and-patch:
+        update-types: [minor, patch]
+    ignore:
+      # Biome 2.6+ formats Markdown and rewrites post frontmatter.
+      - dependency-name: "@biomejs/biome"
+        versions: [">=2.6.0"]
+      # Must match the expressive-code core bundled by satteri-expressive-code.
+      - dependency-name: "@expressive-code/*"
+        update-types: [version-update:semver-minor, version-update:semver-major]
+      # Must match the satteri version used by @astrojs/markdown-satteri.
+      - dependency-name: satteri
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: monthly

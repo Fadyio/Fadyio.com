@@ -73,7 +73,6 @@ prose-content {
       figure,
       hr,
       details,
-      math-display,
       .expressive-code
     ) {
     margin-block: 0 1em;

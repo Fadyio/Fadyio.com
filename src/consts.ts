@@ -3,6 +3,7 @@ import Email from "@/assets/icons/email.svg"
 import GitHub from "@/assets/icons/github.svg"
 import LinkedIn from "@/assets/icons/linkedin.svg"
 import RSS from "@/assets/icons/rss.svg"
+import X from "@/assets/icons/x.svg"
 
 export const SITE = {
   title: "Fady I/O",
@@ -29,5 +30,6 @@ export const SOCIALS: { href: string; label: string; icon: SvgComponent }[] = [
     label: "LinkedIn",
     icon: LinkedIn,
   },
+  { href: "https://x.com/fady_io", label: "X", icon: X },
   { href: "/rss.xml", label: "RSS", icon: RSS },
 ]

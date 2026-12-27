@@ -5,9 +5,9 @@ import {
   blockExpressiveCode,
   inlineExpressiveCode,
 } from "./src/lib/expressive-code"
-import { temmlMath } from "./src/lib/math"
 import { calloutDirective } from "./src/lib/callout"
 import { externalLinks } from "./src/lib/external-links"
+import { contentImages } from "./src/lib/content-images"
 import { headingAnchors } from "./src/lib/heading-anchors"
 
 export default defineConfig({
@@ -32,9 +32,14 @@ export default defineConfig({
   markdown: {
     syntaxHighlight: false,
     processor: satteri({
-      features: { directive: true, math: true },
-      mdastPlugins: [calloutDirective, inlineExpressiveCode, temmlMath],
-      hastPlugins: [externalLinks, blockExpressiveCode, headingAnchors],
+      features: { directive: true },
+      mdastPlugins: [calloutDirective, inlineExpressiveCode],
+      hastPlugins: [
+        externalLinks,
+        blockExpressiveCode,
+        headingAnchors,
+        contentImages,
+      ],
     }),
   },
 })

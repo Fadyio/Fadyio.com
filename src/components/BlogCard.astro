@@ -14,7 +14,7 @@ const Heading = `h${headingLevel}` as "h2" | "h3"
 
 <li class="card">
   {post.data.image && (
-    <a href={`/blog/${post.id}`} tabindex="-1" aria-hidden="true">
+    <a href={`/blog/${post.id}`} tabindex="-1" aria-hidden="true" inert>
       <Image src={post.data.image} alt="" width={640} height={336} />
     </a>
   )}

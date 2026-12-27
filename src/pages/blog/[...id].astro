@@ -24,6 +24,7 @@ type Props = {
 
 const { post, prev, next } = Astro.props
 const { Content } = await render(post)
+
 const crumbs = [
   { label: "Blog", href: "/blog" },
   { label: post.data.title, href: `/blog/${post.id}` },

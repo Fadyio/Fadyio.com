@@ -1,7 +1,7 @@
 # My Personal Website and Blog
 
 <div align="center">
-  <img alt="Logo" src="https://github.com/Fadyio/Fadyio.com/blob/main/public/static/logo.svg" height="200"/>
+  <img alt="Logo" src="public/favicon/logo.svg" height="200"/>
 </div>
 
 <p align="center">
@@ -32,7 +32,7 @@
 
 This repository contains the source code for my personal website, hosted on Cloudflare Pages.  The site is built using Astro, a fast and flexible static site generator.
 
-![pagespeed](public/static/pagespeed.png)
+![pagespeed](docs/pagespeed.png)
 
 ## Tech Stack
 
