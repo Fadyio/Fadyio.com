@@ -19,5 +19,13 @@ jobs:
           node-version-file: .node-version
           cache: pnpm
       - run: pnpm install --frozen-lockfile
+      # Astro's processed images; without this every run re-encodes all of them.
+      - uses: actions/cache@v6
+        with:
+          path: node_modules/.astro
+          key: >-
+            astro-${{ runner.os }}-${{
+            hashFiles('pnpm-lock.yaml', 'src/content/**', 'src/assets/**') }}
+          restore-keys: astro-${{ runner.os }}-
       - run: pnpm test
       - run: pnpm check

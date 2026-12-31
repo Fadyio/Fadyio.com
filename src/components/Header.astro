@@ -139,11 +139,8 @@ const isActive = (href: string) =>
 
     const update = () => {
       const y = window.scrollY
-      if (y > lastY && y > 80) {
-        header.dataset.hidden = "true"
-      } else {
-        delete header.dataset.hidden
-      }
+      // A no-op when the state is unchanged, so scrolling doesn't dirty the DOM.
+      header.toggleAttribute("data-hidden", y > lastY && y > 80)
       lastY = y
       ticking = false
     }

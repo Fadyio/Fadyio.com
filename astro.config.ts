@@ -15,6 +15,8 @@ export default defineConfig({
   trailingSlash: "never",
   build: {
     format: "file",
+    // 17 KB of CSS: inlining removes the only render-blocking request.
+    inlineStylesheets: "always",
   },
   prefetch: { prefetchAll: true },
   server: {
